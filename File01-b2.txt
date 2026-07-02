@@ -1,0 +1,12 @@
+promt1: Đóng vai một Senior System Analyst có 10 năm kinh nghiệm viết tài liệu SRS chuẩn IEEE cho các ngân hàng số. Dựa trên kết quả phân tích nghiệp vụ eKYC của ABC Bank (Zero manual operation) ở bài trước, hãy viết tài liệu Software Requirements Specification (SRS) cho tính năng eKYC này.
+
+Yêu cầu: Hãy viết theo cấu trúc chuẩn IEEE bao gồm 5 phần chính sau:
+
+Introduction (Purpose, Scope, Definitions/Acronyms).
+Overall Description (Product Perspective, User Classes, Constraints).
+Specific Functional Requirements (Chia theo module: Đăng ký tài khoản, Upload & Đọc CCCD/OCR, Xác thực khuôn mặt, Kích hoạt tài khoản). Trình bày chi tiết theo dạng bảng: Mã yêu cầu, Tên, Mô tả, Input, Output.
+Non-Functional Requirements (Security, Performance, Availability).
+Visual Diagram.
+Hãy viết phần 1 đến phần 4 trước bằng tiếng Việt, văn phong chuyên nghiệp, rõ ràng để bàn giao cho Dev và QA
+
+promt 2:Bây giờ hãy viết tiếp Phần 5: Visual Diagram cho tài liệu SRS này. Yêu cầu: Hãy sinh mã Mermaid syntax để vẽ một Use Case Diagram mô tả toàn bộ luồng thao tác giữa Customer và Hệ thống eKYC (bao gồm cả các điểm mở rộng/rủi ro như OCR fail, Liveness fail). Chỉ trả về cột mã Mermaid để tôi có thể render.
